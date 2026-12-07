@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.15](https://github.com/espadat-studio/colporteur/compare/v0.6.14...v0.6.15) - 2026-12-07
+
+### Other
+
+- *(deps)* update tooling dependencies ([#188](https://github.com/espadat-studio/colporteur/pull/188))
+- *(deps)* update runtime dependencies ([#189](https://github.com/espadat-studio/colporteur/pull/189))
+
 ## [0.6.14](https://github.com/espadat-studio/colporteur/compare/v0.6.13...v0.6.14) - 2026-11-30
 
 ### Other
