@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.16](https://github.com/espadat-studio/colporteur/compare/v0.6.15...v0.6.16) - 2026-12-21
+
+### Other
+
+- *(deps)* bump semver from 7.8.5 to 7.8.6 in /docs in the npm_and_yarn group across 1 directory ([#193](https://github.com/espadat-studio/colporteur/pull/193))
+- *(deps)* update runtime dependencies ([#191](https://github.com/espadat-studio/colporteur/pull/191))
+- *(deps)* update tooling dependencies ([#192](https://github.com/espadat-studio/colporteur/pull/192))
+
 ## [0.6.15](https://github.com/espadat-studio/colporteur/compare/v0.6.14...v0.6.15) - 2026-12-07
 
 ### Other
